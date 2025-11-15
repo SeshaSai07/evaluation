@@ -1,0 +1,138 @@
+body
+{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+nav
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    border-bottom: 2px solid rgb(200, 200, 200);
+}
+
+nav .menu
+{
+    display: flex;
+    gap: 30px;
+}
+
+nav p
+{
+    margin: 0;
+}
+
+nav button
+{
+    background:  red;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    cursor: pointer;
+}
+
+.top
+{
+    padding: 20px 40px;
+}
+
+.top-grid
+{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap : 25px;
+}
+
+.card
+{
+    padding: 20px;
+    text-align: center;
+}
+
+.card p
+{
+    font-size: 14px;
+    line-height: 1.4;
+    padding: 0 10px;
+}
+
+.red
+{
+    background: #d92b2b;
+    text-align: center;
+}
+
+.card img
+{
+    width: 130px;
+    height: 130px;
+}
+
+.card button
+{
+    border: 1px solid white;
+    padding: 8px 15px;
+    background:  transparent;
+    color: white;
+    cursor: pointer;
+}
+
+.card h3{
+    margin: 15px 0 8px;
+}
+
+.mid
+{
+    padding: 20px 40px;
+}
+
+.mid-grid
+{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.box
+{
+    border: 1px solid rgb(140, 140, 140);
+    text-align: center;
+    padding: 20px;
+    cursor: pointer;
+}
+
+.box img
+{
+    width: 70px;
+}
+
+.link
+{
+    color: red;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.bottom
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px;
+}
+
+.bottom .phone
+{
+    width: 280px;
+}
+
+.stores img
+{
+    width: 140px;
+    margin-right: 10px;
+}
